@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Glow | Belleza Natural</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts para una tipografía elegante -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabecera / Navegación -->
+    <header>
+        <div class="logo">BLOOM & GLOW</div>
+        <nav>
+            <a href="#productos">Colección</a>
+            <a href="#filosofia">Nuestra Filosofía</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Portada -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Descubre tu Brillo Natural</h1>
+            <p>Una colección premium inspirada en la delicadeza de los pétalos de rosa y la luz interior.</p>
+            <a href="#productos" class="btn">Ver Colección</a>
+        </div>
+    </section>
+
+    <!-- Sección de Productos -->
+    <section id="productos" class="products-section">
+        <h2 class="section-title">La Colección Esencial</h2>
+        <p class="section-subtitle">Texturas sedosas, tonos vibrantes y acabados impecables para resaltar tu belleza única.</p>
+
+        <div class="products-grid">
+            <!-- Producto 1: Polvo Compacto -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Gemini_Generated_Image_84i2u184i2u184i2.png" alt="Silky Touch Compact Powder - Bloom & Glow" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Silky Touch Compact Powder</h3>
+                    <p class="product-shade">Tono: Fair-Light (10g)</p>
+                    <p class="product-description">Un polvo compacto sedoso que sella el maquillaje con un acabado natural y ligero, controlando el brillo sin resecar la piel.</p>
+                    <div class="product-meta">
+                        <span class="price">$28.000</span>
+                        <button class="btn-add" onclick="addToCart('Polvo Compacto Silky Touch', 28000)">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2: Tinta de Labios -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Gemini_Generated_Image_mb881vmb881vmb88.png" alt="Tinta de Labios Berry Stain - Bloom & Glow" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Tinta de Labios / Berry Stain</h3>
+                    <p class="product-shade">Tono: Berry Stain (10ml)</p>
+                    <p class="product-description">Aporta un toque de color vibrante y duradero con una textura ligera y de rápida absorción que emula el rubor natural de los labios.</p>
+                    <div class="product-meta">
+                        <span class="price">$22.000</span>
+                        <button class="btn-add" onclick="addToCart('Tinta de Labios Berry Stain', 22000)">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3: Pestañina -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="Gemini_Generated_Image_x3pbghx3pbghx3pb.png" alt="Ultimate Lift Mascara - Bloom & Glow" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Ultimate Lift Mascara</h3>
+                    <p class="product-shade">Tono: Onyx Black (10ml)</p>
+                    <p class="product-description">Máscara de pestañas diseñada para elevar, alargar y dar un volumen extraordinario desde la raíz, manteniendo una definición perfecta durante todo el día.</p>
+                    <div class="product-meta">
+                        <span class="price">$25.000</span>
+                        <button class="btn-add" onclick="addToCart('Mascara Ultimate Lift', 25000)">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Filosofía / Valor de Marca -->
+    <section id="filosofia" class="philosophy-section">
+        <div class="philosophy-content">
+            <h2>Belleza Consciente & Radiante</h2>
+            <p>Cada fórmula de <strong>Bloom & Glow</strong> ha sido desarrollada bajo rigurosos estándares de calidad, utilizando ingredientes que cuidan tu piel mientras realzan tu apariencia. Inspirados en la armonía de la naturaleza, nuestros empaques en tonos oro rosa y vidrio esmerilado reflejan el lujo sutil que mereces en tu rutina diaria.</p>
+        </div>
+    </section>
+
+    <!-- Carrito Lateral (Desplegable) -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Los productos agregados aparecerán aquí dinámicamente -->
+            <p class="empty-message">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cart-total-price">$0</span></div>
+            <button class="btn-checkout" onclick="checkout()">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer id="contacto">
+        <p>&copy; 2026 Bloom & Glow Cosmetics. Todos los derechos reservados.</p>
+        <p>Diseño conceptual inspirado en la elegancia floral y el cuidado personal.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
